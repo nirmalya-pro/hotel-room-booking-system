@@ -15,6 +15,7 @@
 ## 📑 Table of Contents
 
 - [📖 Project Overview](#-project-overview)
+- [✨ Key Features & Menu Options](#-key-features--menu-options)
 - [🛠️ Technologies & Concepts Used](#️-technologies--concepts-used)
 - [💻 Core C Source Code Snippets](#-core-c-source-code-snippets)
 - [🚀 Compilation & Execution Guide](#-compilation--execution-guide)
@@ -25,7 +26,23 @@
 
 ## 📖 Project Overview
 
-**Hotel Room Booking and Customer Management System** is a robust, console-based application written in pure **C** as a college project for **Programming for Problem Solving (PPS)**. It manages room reservations, customer profiles, billing history, and date calculations entirely through structured programming, loops, pointers, and file input/output handling.
+**Hotel Room Booking and Customer Management System** is a robust, console-based application written in pure **C** as a college project for **Programming for Problem Solving (PPS)**. It manages room reservations, customer profiles, billing history, VIP amenities, and analytics entirely through structured programming, loops, pointers, and file input/output handling.
+
+---
+
+## ✨ Key Features & Menu Options
+
+1. **Display Rooms:** View all available hotel rooms, categories, and nightly rates.
+2. **Register Customer:** Add new guest profiles and contact details.
+3. **Manage Rooms:** Configure room inventory and availability.
+4. **Create New Booking:** Reserve rooms by category, check-in/check-out dates, and guest IDs.
+5. **Display All Bookings:** Review active reservations and reservation statuses.
+6. **Search Customer / Booking:** Instantly lookup guest records or reservation details.
+7. **Cancel Booking:** Handle reservation cancellations securely.
+8. **Customer Checkout & Final Bill:** Process guest departures and compute total stays, meals, and charges.
+9. **View Bill History:** Inspect past invoices and billing logs.
+10. **VIP Loyalty & Amenities:** Unlock complimentary airport pickups, spa discounts, and priority express checkouts.
+11. **Hotel Analytics & Revenue Report:** Real-time metrics tracking total registered customers, active room occupancy, and system status.
 
 ---
 
@@ -74,7 +91,7 @@ struct Booking {
 ## 🚀 Compilation & Execution Guide
 
 ### Prerequisites
-Ensure you have a C compiler installed (such as `gcc` or MinGW on Windows).
+Ensure you have a C compiler installed (such as `gcc` or MinGW on Windows) for the VS Code terminal.
 
 ### 1. Clone the Repository
 ```bash
@@ -82,7 +99,7 @@ git clone https://github.com/nirmalya-pro/hotel-room-booking-system.git
 cd hotel-room-booking-system
 ```
 
-### 2. Compile the C Source Code
+### 2. Compile the C Source Code in VS Code Terminal
 ```bash
 gcc hotel_management_system.c -o hotel_system
 ```
